@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Italian - Ibn e Sham</title>
+    <meta name="description" content="Italian dishes like pizza and pasta at Ibn e Sham.">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+
+<header>
+    <div class="site-header">
+        <h1 class="site-title">Ibn e Sham <small class="tagline">Italian Cuisine 🇮🇹</small></h1>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="#" id="cart-count" aria-label="Cart">Cart (0)</a>
+        </nav>
+    </div>
+</header>
+
+<section class="menu container">
+    <h2 class="section-title">Desi Specialties 🇮🇳</h2>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Chicken Curry" data-price="350" aria-label="Add Chicken Curry to cart for ₹350" onclick="addToCart('Chicken Curry', 350)">
+        <img src="https://www.spicebangla.com/wp-content/uploads/2024/10/Chicken-Curry-Recipe0.webp" alt="Chicken Curry">
+        <h4>Chicken Curry</h4>
+        <p class="price">₹350</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Biryani" data-price="400" aria-label="Add Biryani to cart for ₹400" onclick="addToCart('Biryani', 400)">
+        <img src="https://vismaifood.com/storage/app/uploads/public/e12/7b7/127/thumb__1200_0_0_0_auto.jpg" alt="Biryani">
+        <h4>Biryani</h4>
+        <p class="price">₹400</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Tandoori Chicken" data-price="450" aria-label="Add Tandoori Chicken to cart for ₹450" onclick="addToCart('Tandoori Chicken', 450)">
+        <img src="https://sinfullyspicy.com/wp-content/uploads/2014/07/1200-by-1200-images-2.jpg" alt="Tandoori Chicken">
+        <h4>Tandoori Chicken</h4>
+        <p class="price">₹450</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Nihari" data-price="500" aria-label="Add Nihari to cart for ₹500" onclick="addToCart('Nihari', 500)">
+        <img src="https://i.ndtvimg.com/i/2017-06/nihari_650x400_81498470650.jpg" alt="Nihari">
+        <h4>Nihari</h4>
+        <p class="price">₹500</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Mixed Vegetable" data-price="300" aria-label="Add Mixed Vegetable to cart for ₹300" onclick="addToCart('Mixed Vegetable', 300)">
+        <img src="https://shwetainthekitchen.com/wp-content/uploads/2023/03/mixed-vegetable-curry.jpg" alt="Mixed Vegetable">
+        <h4>Mixed Vegetable</h4>
+        <p class="price">₹300</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Roosh" data-price="350" aria-label="Add Roosh to cart for ₹350" onclick="addToCart('Roosh', 350)">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXPuvZsJIvaFO3NQGLjxWlF1rrsbH39joRZQ&s" alt="Roosh">
+        <h4>Mutton-Roosh</h4>
+        <p class="price">₹1050</p>
+    </div>
+
+</section>
+
+
+
+
+<section class="cart">
+    <h2>🛒 Cart</h2>
+    <ul id="cart"></ul>
+    <p id="total">Total: ₹0</p>
+</section>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-about">
+      <h3>Ibn e Sham</h3>
+      <p>Fresh, local ingredients & friendly service.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-partners">
+      <h4>Partners</h4>
+      <div class="partners-grid">
+        <a href="#" class="partner"><img src="images/partner1.svg" alt="Partner 1 logo"></a>
+        <a href="#" class="partner"><img src="images/partner2.svg" alt="Partner 2 logo"></a>
+        <a href="#" class="partner"><img src="images/partner3.svg" alt="Partner 3 logo"></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <small>© 2026 Global Taste Restaurant</small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

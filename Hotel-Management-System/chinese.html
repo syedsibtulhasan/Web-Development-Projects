@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Italian - Ibn e Sham</title>
+    <meta name="description" content="Italian dishes like pizza and pasta at Ibn e Sham.">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+
+<header>
+    <div class="site-header">
+        <h1 class="site-title">Ibn e Sham <small class="tagline">Italian Cuisine 🇮🇹</small></h1>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="#" id="cart-count" aria-label="Cart">Cart (0)</a>
+        </nav>
+    </div>
+</header>
+
+<section class="menu container">
+    <h2 class="section-title">Chinese Specialties 🥢</h2>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Spring Rolls" data-price="250" aria-label="Add Spring Rolls to cart for ₹250" onclick="addToCart('Spring Rolls', 250)">
+        <img src="https://hot-thai-kitchen.com/wp-content/uploads/2014/10/crispy-spring-rolls-sq-new.jpg" alt="Spring Rolls">
+        <h4>Spring Rolls</h4>
+        <p class="price">₹250</p>
+    </div>
+
+
+    <div class="food-card" role="button" tabindex="0" data-item="Fried Rice" data-price="300" aria-label="Add Fried Rice to cart for ₹300" onclick="addToCart('Fried Rice', 300)">
+        <img src="https://shwetainthekitchen.com/wp-content/uploads/2023/06/veg-fried-rice.jpg" alt="Fried Rice">
+        <h4>Fried Rice</h4>
+        <p class="price">₹300</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Chow Mein" data-price="350" aria-label="Add Chow Mein to cart for ₹350" onclick="addToCart('Chow Mein', 350)">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHAMC0Z2G27sK1SKFD1ex2-qqmOW7WLm7kCQ&s" alt="Chow Mein">
+        <h4>Chow Mein</h4>
+        <p class="price">₹350</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Dumplings" data-price="300" aria-label="Add Dumplings to cart for ₹300" onclick="addToCart('Dumplings', 300)">
+        <img src="https://www.recipetineats.com/tachyon/2022/09/Vegetable-Dumplings-1-on-plate.jpg" alt="Dumplings">
+        <h4>Dumplings</h4>
+        <p class="price">₹300</p>
+    </div>
+
+</section>
+
+
+
+
+<section class="cart">
+    <h2>🛒 Cart</h2>
+    <ul id="cart"></ul>
+    <p id="total">Total: ₹0</p>
+</section>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-about">
+      <h3>Ibn e Sham</h3>
+      <p>Fresh, local ingredients & friendly service.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-partners">
+      <h4>Partners</h4>
+      <div class="partners-grid">
+        <a href="#" class="partner"><img src="images/partner1.svg" alt="Partner 1 logo"></a>
+        <a href="#" class="partner"><img src="images/partner2.svg" alt="Partner 2 logo"></a>
+        <a href="#" class="partner"><img src="images/partner3.svg" alt="Partner 3 logo"></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <small>© 2026 Global Taste Restaurant</small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

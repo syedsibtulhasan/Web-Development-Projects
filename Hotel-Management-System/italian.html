@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Italian - Ibn e Sham</title>
+    <meta name="description" content="Italian dishes like pizza and pasta at Ibn e Sham.">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+
+<header>
+    <div class="site-header">
+        <h1 class="site-title">Ibn e Sham <small class="tagline">Italian Cuisine 🇮🇹</small></h1>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="#" id="cart-count" aria-label="Cart">Cart (0)</a>
+        </nav>
+    </div>
+</header>
+
+<section class="menu container">
+    <h2 class="section-title">Italian Specialties 🇮🇹</h2>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Margherita Pizza" data-price="299" aria-label="Add Margherita Pizza to cart for ₹299" onclick="addToCart('Margherita Pizza', 299)">
+        <img src="https://www.acouplecooks.com/wp-content/uploads/2022/10/Margherita-Pizza-093.jpg" alt="Margherita Pizza">
+        <h4>Margherita Pizza</h4>
+        <p class="price">₹299</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Pepperoni Pizza" data-price="349" aria-label="Add Pepperoni Pizza to cart for ₹349" onclick="addToCart('Pepperoni Pizza', 349)">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkb8bnpzQOP0j7G7CFRtJgdI1K2cIVbV-aZQ&s" alt="Pepperoni Pizza">
+        <h4>Pepperoni Pizza</h4>
+        <p class="price">₹349</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Pasta Alfredo" data-price="299" aria-label="Add Pasta Alfredo to cart for ₹299" onclick="addToCart('Pasta Alfredo', 299)">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6qMo4Tgre9x6aufufa2SJnTKOzhotVN7opQ&s" alt="Pasta Alfredo">
+        <h4>Pasta Alfredo</h4>
+        <p class="price">₹299</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Pasta Carbonara" data-price="319" aria-label="Add Pasta Carbonara to cart for ₹319" onclick="addToCart('Pasta Carbonara', 319)">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGS_pjCUdzyYsVhNhcvG6DH0gqqGQ0Udx-rQ&s" alt="Pasta Carbonara">
+        <h4>Pasta Carbonara</h4>
+        <p class="price">₹319</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Lasagna" data-price="359" aria-label="Add Lasagna to cart for ₹359" onclick="addToCart('Lasagna', 359)">
+        <img src="https://www.tasteofhome.com/wp-content/uploads/2025/07/Best-Lasagna_EXPS_ATBBZ25_36333_DR_07_01_2b.jpg" alt="Lasagna">
+        <h4>Lasagna</h4>
+        <p class="price">₹359</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Risotto" data-price="329" aria-label="Add Risotto to cart for ₹329" onclick="addToCart('Risotto', 329)">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa1KY1W6AkX9tXUGEIRPZnVO11qDrwIVXTyg&s" alt="Risotto">
+        <h4>Risotto</h4>
+        <p class="price">₹329</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Bruschetta" data-price="199" aria-label="Add Bruschetta to cart for ₹199" onclick="addToCart('Bruschetta', 199)">
+        <img src="https://emilybites.com/wp-content/uploads/2023/11/Tomato-and-Goat-Cheese-Bruschetta-5b.jpg" alt="Bruschetta">
+        <h4>Bruschetta</h4>
+        <p class="price">₹199</p>
+    </div>
+
+    <div class="food-card" role="button" tabindex="0" data-item="Tiramisu" data-price="249" aria-label="Add Tiramisu to cart for ₹249" onclick="addToCart('Tiramisu', 249)">
+        <img src="https://static01.nyt.com/images/2017/04/05/dining/05COOKING-TIRAMISU1/05COOKING-TIRAMISU1-googleFourByThree-v2.jpg" alt="Tiramisu">
+        <h4>Tiramisu</h4>
+        <p class="price">₹249</p>
+    </div>
+    
+</section>
+
+
+
+
+<section class="cart">
+    <h2>🛒 Cart</h2>
+    <ul id="cart"></ul>
+    <p id="total">Total: ₹0</p>
+</section>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-about">
+      <h3>Ibn e Sham</h3>
+      <p>Fresh, local ingredients & friendly service.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-partners">
+      <h4>Partners</h4>
+      <div class="partners-grid">
+        <a href="#" class="partner"><img src="images/partner1.svg" alt="Partner 1 logo"></a>
+        <a href="#" class="partner"><img src="images/partner2.svg" alt="Partner 2 logo"></a>
+        <a href="#" class="partner"><img src="images/partner3.svg" alt="Partner 3 logo"></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <small>© 2026 Global Taste Restaurant</small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
